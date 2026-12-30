@@ -1,4 +1,3 @@
 # myfirstproject-demo
 This is my first github repository
-hello world
-how are you
+Author: Atharv Ghorpade
